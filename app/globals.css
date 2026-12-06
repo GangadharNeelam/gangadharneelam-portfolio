@@ -1,25 +1,27 @@
 /* ============================================================================
- * GANGADHARNEELAM.COM — RAYCAST DARK COLOR GRADING × STRUCTURED ML PORTFOLIO
- * Preserves exact Raycast palette (#07080a obsidian, #ff6363 coral-red,
- * #a041ff violet, #8df8ff cyan, #22c55e live green) across a clean multi-page
- * editorial architecture.
+ * GANGADHARNEELAM.COM — CLEAN LIGHT & INDIGO PORTFOLIO THEME
+ * Crisp white canvas, subtle graph-paper hero grid, indigo-violet accents,
+ * midnight-navy architecture diagram & footer.
  * ============================================================================ */
 
 :root {
-  color-scheme: dark;
-  --bg: #07080a;
-  --bg-elevated: #0c0d0f;
-  --bg-band: #0a0b0e;
-  --card-gradient: linear-gradient(137deg, #121318 4.87%, #0c0d10 75.88%);
-  --border: rgba(255, 255, 255, 0.085);
-  --border-strong: rgba(255, 255, 255, 0.16);
-  --text: #f5f5f7;
-  --text-secondary: #a1a1aa;
-  --text-muted: #71717a;
-  --raycast-red: #ff6363;
-  --raycast-coral: #ff7b72;
-  --raycast-violet: #a041ff;
-  --raycast-cyan: #8df8ff;
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-band: #f8f9fc;
+  --surface: #ffffff;
+  --surface-tint: #f5f4ff;
+  --navy-dark: #0f1221;
+  --navy-card: #15192d;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --border-accent: #d8d4fe;
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --indigo: #5b46f6;
+  --indigo-hover: #4c35e8;
+  --violet: #7c3aed;
+  --lavender-soft: #eef0ff;
   --live-green: #22c55e;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -59,68 +61,15 @@ button {
   cursor: pointer;
 }
 
-/* ---------- Shell & Raycast Ambient Backdrop ---------- */
+/* ---------- Shell & Graph-Paper Grid Background ---------- */
 
 .pf-shell {
   position: relative;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  isolation: isolate;
-}
-
-.pf-backdrop {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  overflow: hidden;
-}
-
-.pf-aura {
-  position: absolute;
-  top: -18rem;
-  left: 50%;
-  width: min(76rem, 130vw);
-  height: 44rem;
-  transform: translateX(-50%);
-  background: radial-gradient(
-    ellipse 52% 55% at 50% 34%,
-    rgba(255, 99, 99, 0.24) 0%,
-    rgba(205, 74, 74, 0.12) 38%,
-    rgba(160, 65, 255, 0.08) 64%,
-    transparent 78%
-  );
-  filter: blur(44px);
-}
-
-.pf-aura-secondary {
-  position: absolute;
-  top: 18rem;
-  right: -12rem;
-  width: 38rem;
-  height: 38rem;
-  background: radial-gradient(
-    circle,
-    rgba(56, 160, 217, 0.07) 0%,
-    rgba(160, 65, 255, 0.07) 40%,
-    transparent 72%
-  );
-  filter: blur(55px);
-}
-
-.pf-grid-mask {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(
-    ellipse 80% 55% at 50% 15%,
-    #000 10%,
-    transparent 78%
-  );
+  background: var(--bg);
+  color: var(--text);
 }
 
 .pf-main {
@@ -129,7 +78,7 @@ button {
 
 .pf-container {
   width: 100%;
-  max-width: 70rem;
+  max-width: 72rem;
   margin: 0 auto;
   padding: 0 1.25rem;
 }
@@ -146,18 +95,27 @@ button {
   gap: 2.75rem;
 }
 
-/* ---------- Shared Sticky Header ---------- */
+.pf-grid-bg {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------- Shared Sticky Light Header ---------- */
 
 .pf-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(7, 8, 10, 0.84);
-  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
 }
 
 .pf-header-inner {
-  max-width: 70rem;
+  max-width: 72rem;
   margin: 0 auto;
   min-height: 4.25rem;
   padding: 0.65rem 1.25rem;
@@ -173,9 +131,9 @@ button {
   width: 100%;
   background: linear-gradient(
     90deg,
-    rgba(255, 99, 99, 0.32) 0%,
-    rgba(160, 65, 255, 0.35) 50%,
-    rgba(141, 248, 255, 0.2) 100%
+    rgba(91, 70, 246, 0.22) 0%,
+    rgba(124, 58, 237, 0.35) 50%,
+    rgba(91, 70, 246, 0.22) 100%
   );
 }
 
@@ -189,18 +147,15 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2rem;
-  height: 2rem;
+  width: 2.05rem;
+  height: 2.05rem;
   border-radius: 0.55rem;
-  background: linear-gradient(135deg, #ff6363 0%, #c93b5b 60%, #a041ff 100%);
+  background: linear-gradient(135deg, #635bff 0%, #7c3aed 100%);
   color: #ffffff;
-  font-family: var(--font-mono), monospace;
-  font-size: 0.76rem;
-  font-weight: 700;
+  font-size: 0.95rem;
+  font-weight: 800;
   flex-shrink: 0;
-  box-shadow:
-    0 0 18px rgba(255, 99, 99, 0.36),
-    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  box-shadow: 0 4px 12px rgba(91, 70, 246, 0.28);
 }
 
 .pf-brand-text {
@@ -210,7 +165,7 @@ button {
 }
 
 .pf-brand-name {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 700;
   letter-spacing: -0.015em;
   color: var(--text);
@@ -218,8 +173,8 @@ button {
 
 .pf-brand-kicker {
   font-family: var(--font-mono), monospace;
-  font-size: 0.6rem;
-  letter-spacing: 0.1em;
+  font-size: 0.58rem;
+  letter-spacing: 0.11em;
   color: var(--text-muted);
   margin-top: 2px;
 }
@@ -227,15 +182,15 @@ button {
 .pf-nav {
   display: flex;
   align-items: center;
-  gap: 0.3rem;
+  gap: 0.25rem;
   flex-wrap: wrap;
 }
 
 .pf-nav-link,
 .pf-nav-ext {
-  padding: 0.42rem 0.78rem;
-  border-radius: 9999px;
-  font-size: 0.83rem;
+  padding: 0.44rem 0.82rem;
+  border-radius: 0.55rem;
+  font-size: 0.85rem;
   font-weight: 500;
   color: var(--text-secondary);
   transition:
@@ -246,38 +201,40 @@ button {
 .pf-nav-link:hover,
 .pf-nav-ext:hover {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.06);
+  background: #f3f4f6;
 }
 
 .pf-nav-link.is-current {
-  color: #fecaca;
-  background: rgba(255, 99, 99, 0.14);
-  border: 1px solid rgba(255, 99, 99, 0.28);
+  color: var(--text);
+  font-weight: 600;
+  background: var(--lavender-soft);
 }
 
 .pf-nav-div {
   width: 1px;
-  height: 1.1rem;
-  background: var(--border-strong);
-  margin: 0 0.25rem;
+  height: 1.15rem;
+  background: var(--border);
+  margin: 0 0.3rem;
 }
 
 .pf-nav-cta {
-  padding: 0.44rem 0.95rem;
+  padding: 0.46rem 1.05rem;
   border-radius: 9999px;
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  background: linear-gradient(135deg, #ff6363 0%, #c93b5b 62%, #a041ff 100%);
+  background: linear-gradient(135deg, #5b46f6 0%, #7c3aed 100%);
   color: #ffffff;
-  box-shadow: 0 4px 18px rgba(255, 99, 99, 0.26);
+  box-shadow: 0 4px 14px rgba(91, 70, 246, 0.28);
   transition:
     transform 180ms ease,
-    box-shadow 180ms ease;
+    box-shadow 180ms ease,
+    filter 180ms ease;
 }
 
 .pf-nav-cta:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 24px rgba(255, 99, 99, 0.36);
+  box-shadow: 0 6px 20px rgba(91, 70, 246, 0.38);
+  filter: brightness(1.04);
 }
 
 /* ---------- Shared Buttons, Eyebrows & Pills ---------- */
@@ -289,7 +246,7 @@ button {
   font-weight: 600;
   letter-spacing: 0.11em;
   text-transform: uppercase;
-  color: var(--raycast-coral);
+  color: var(--indigo);
 }
 
 .pf-btn-row {
@@ -304,25 +261,25 @@ button {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  min-height: 2.65rem;
-  padding: 0.55rem 1.25rem;
+  min-height: 2.7rem;
+  padding: 0.55rem 1.35rem;
   border-radius: 9999px;
   border: 0;
-  background: linear-gradient(135deg, #ff6363 0%, #c93b5b 58%, #a041ff 100%);
+  background: linear-gradient(135deg, #5b46f6 0%, #7c3aed 100%);
   color: #ffffff;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  box-shadow:
-    0 6px 22px rgba(255, 99, 99, 0.26),
-    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 18px rgba(91, 70, 246, 0.28);
   transition:
     transform 180ms ease,
-    box-shadow 180ms ease;
+    box-shadow 180ms ease,
+    filter 180ms ease;
 }
 
 .pf-btn-primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 10px 28px rgba(255, 99, 99, 0.36);
+  box-shadow: 0 10px 24px rgba(91, 70, 246, 0.36);
+  filter: brightness(1.04);
 }
 
 .pf-btn-ghost {
@@ -330,14 +287,14 @@ button {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  min-height: 2.65rem;
-  padding: 0.55rem 1.2rem;
+  min-height: 2.7rem;
+  padding: 0.55rem 1.3rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.04);
+  background: #ffffff;
   border: 1px solid var(--border-strong);
   color: var(--text);
-  font-size: 0.86rem;
-  font-weight: 500;
+  font-size: 0.88rem;
+  font-weight: 600;
   transition:
     background-color 180ms ease,
     border-color 180ms ease,
@@ -345,8 +302,9 @@ button {
 }
 
 .pf-btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.09);
-  border-color: rgba(255, 255, 255, 0.28);
+  background: var(--bg-band);
+  border-color: var(--indigo);
+  color: var(--indigo);
   transform: translateY(-1px);
 }
 
@@ -359,26 +317,27 @@ button {
 .pf-tech-pill {
   display: inline-flex;
   align-items: center;
-  padding: 0.28rem 0.65rem;
+  padding: 0.28rem 0.68rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid var(--border);
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
   font-family: var(--font-mono), monospace;
   font-size: 0.72rem;
-  color: #d4d4d8;
+  font-weight: 500;
+  color: #334155;
 }
 
 .pf-case-pill {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.32rem 0.75rem;
+  padding: 0.32rem 0.78rem;
   border-radius: 9999px;
-  background: rgba(255, 99, 99, 0.1);
-  border: 1px solid rgba(255, 99, 99, 0.28);
+  background: var(--lavender-soft);
+  border: 1px solid var(--border-accent);
   font-size: 0.78rem;
   font-weight: 600;
-  color: #fecaca;
+  color: var(--indigo);
   transition:
     background-color 180ms ease,
     border-color 180ms ease,
@@ -386,16 +345,12 @@ button {
 }
 
 .pf-case-pill:hover {
-  background: rgba(255, 99, 99, 0.2);
-  border-color: rgba(255, 99, 99, 0.5);
+  background: #e0e3ff;
+  border-color: var(--indigo);
   transform: translateY(-1px);
 }
 
-/* ---------- Home Hero & Architecture Card ---------- */
-
-.pf-grid-bg {
-  border-bottom: 1px solid var(--border);
-}
+/* ---------- Home Hero & Midnight Architecture Card ---------- */
 
 .pf-hero {
   padding: clamp(2.75rem, 6vw, 4.75rem) 0;
@@ -404,7 +359,7 @@ button {
 .pf-hero-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2.5rem;
+  gap: 2.75rem;
   align-items: center;
 }
 
@@ -416,26 +371,26 @@ button {
 }
 
 .pf-avatar-ring {
-  width: 4.75rem;
-  height: 4.75rem;
+  width: 5.25rem;
+  height: 5.25rem;
   border-radius: 9999px;
   padding: 3px;
-  background: linear-gradient(135deg, #ff6363 0%, #a041ff 60%, #8df8ff 100%);
-  box-shadow: 0 0 32px rgba(255, 99, 99, 0.26);
+  background: linear-gradient(135deg, #635bff 0%, #8b5cf6 100%);
+  box-shadow: 0 8px 22px rgba(91, 70, 246, 0.22);
 }
 
 .pf-avatar-inner {
   width: 100%;
   height: 100%;
   border-radius: 9999px;
-  background: #0d0e12;
+  background: linear-gradient(145deg, #eef0ff 0%, #ffffff 100%);
+  border: 2px solid #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono), monospace;
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--indigo);
   letter-spacing: -0.02em;
 }
 
@@ -443,15 +398,16 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.34rem 0.8rem;
+  padding: 0.36rem 0.85rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   font-family: var(--font-mono), monospace;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: #e4e4e7;
+  color: var(--indigo);
 }
 
 .pf-live-dot {
@@ -459,33 +415,24 @@ button {
   height: 0.45rem;
   border-radius: 9999px;
   background: var(--live-green);
-  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.28);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.22);
   flex-shrink: 0;
 }
 
 .pf-hero-title {
-  font-size: clamp(2.45rem, 6vw, 3.85rem);
-  font-weight: 700;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.65rem, 6.2vw, 4.15rem);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -0.04em;
   color: var(--text);
-}
-
-.pf-serif-accent {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  background: linear-gradient(120deg, #ffffff 10%, #ffb3b3 65%, #d8b4fe 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  display: flex;
+  flex-direction: column;
 }
 
 .pf-hero-lead {
   max-width: 34rem;
-  font-size: clamp(0.96rem, 2vw, 1.06rem);
-  line-height: 1.66;
+  font-size: clamp(0.98rem, 2vw, 1.08rem);
+  line-height: 1.65;
   color: var(--text-secondary);
 }
 
@@ -494,7 +441,7 @@ button {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  padding: 1rem 0;
+  padding: 1.15rem 0;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -506,31 +453,32 @@ button {
 }
 
 .pf-kpi-value {
-  font-size: clamp(1rem, 2.2vw, 1.25rem);
+  font-size: clamp(1.05rem, 2.2vw, 1.32rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--raycast-coral);
+  color: var(--indigo);
 }
 
 .pf-kpi-label {
-  font-size: 0.74rem;
+  font-size: 0.76rem;
   line-height: 1.35;
-  color: var(--text-secondary);
+  color: var(--text-muted);
 }
 
-/* Right-Column Architecture Diagram Card */
+/* Right-Column Dark Architecture Diagram Card (Signature Dark Element) */
 
 .pf-arch-card {
   border-radius: 1.25rem;
-  padding: 1.35rem;
-  background: linear-gradient(150deg, #11131a 0%, #0b0c10 100%);
-  border: 1px solid rgba(255, 255, 255, 0.13);
+  padding: 1.5rem;
+  background: linear-gradient(155deg, #16192c 0%, #0f1221 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   box-shadow:
-    0 28px 64px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    0 28px 60px -12px rgba(15, 18, 33, 0.34),
+    0 4px 16px rgba(15, 18, 33, 0.14);
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
+  color: #f8fafc;
 }
 
 .pf-arch-head {
@@ -538,15 +486,15 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .pf-arch-title {
   font-family: var(--font-mono), monospace;
   font-size: 0.66rem;
   letter-spacing: 0.09em;
-  color: var(--text-muted);
+  color: #94a3b8;
 }
 
 .pf-arch-live {
@@ -561,35 +509,35 @@ button {
 }
 
 .pf-arch-node {
-  padding: 0.8rem 0.95rem;
+  padding: 0.85rem 1rem;
   border-radius: 0.8rem;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.09);
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.22rem;
 }
 
 .pf-arch-node.is-accent {
   background: linear-gradient(
     135deg,
-    rgba(255, 99, 99, 0.14) 0%,
-    rgba(160, 65, 255, 0.14) 100%
+    rgba(91, 70, 246, 0.24) 0%,
+    rgba(124, 58, 237, 0.2) 100%
   );
-  border-color: rgba(255, 99, 99, 0.34);
+  border-color: rgba(139, 92, 246, 0.45);
 }
 
 .pf-arch-lbl {
   font-family: var(--font-mono), monospace;
   font-size: 0.62rem;
   letter-spacing: 0.09em;
-  color: var(--text-muted);
+  color: #94a3b8;
 }
 
 .pf-arch-val {
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   font-weight: 600;
-  color: var(--text);
+  color: #ffffff;
 }
 
 .pf-arch-connector {
@@ -605,19 +553,15 @@ button {
   position: absolute;
   width: 1px;
   height: 100%;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 99, 99, 0.5),
-    rgba(160, 65, 255, 0.5)
-  );
+  background: rgba(139, 92, 246, 0.55);
 }
 
 .pf-arch-pulse {
   width: 6px;
   height: 6px;
   border-radius: 9999px;
-  background: var(--raycast-red);
-  box-shadow: 0 0 10px var(--raycast-red);
+  background: #8b5cf6;
+  box-shadow: 0 0 12px #8b5cf6;
 }
 
 .pf-arch-fork {
@@ -630,12 +574,7 @@ button {
 .pf-arch-fork-line {
   width: 66%;
   height: 1px;
-  background: linear-gradient(
-    90deg,
-    rgba(255, 99, 99, 0.4),
-    rgba(160, 65, 255, 0.55),
-    rgba(141, 248, 255, 0.45)
-  );
+  background: rgba(139, 92, 246, 0.48);
 }
 
 .pf-arch-branches {
@@ -645,9 +584,9 @@ button {
 }
 
 .pf-arch-branch {
-  padding: 0.65rem 0.55rem;
+  padding: 0.7rem 0.5rem;
   border-radius: 0.7rem;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.09);
   text-align: center;
   display: flex;
@@ -656,27 +595,27 @@ button {
 }
 
 .pf-arch-branch strong {
-  font-size: 0.75rem;
-  color: var(--text);
+  font-size: 0.76rem;
+  color: #ffffff;
 }
 
 .pf-arch-branch span {
   font-family: var(--font-mono), monospace;
   font-size: 0.62rem;
-  color: var(--text-muted);
+  color: #94a3b8;
 }
 
 .pf-arch-caption {
   margin-top: 0.35rem;
   font-size: 0.76rem;
   line-height: 1.5;
-  color: var(--text-muted);
+  color: #94a3b8;
 }
 
 /* ---------- Sections, Banding & Headings ---------- */
 
 .pf-section {
-  padding: clamp(3rem, 6vw, 4.75rem) 0;
+  padding: clamp(3.25rem, 6vw, 5rem) 0;
 }
 
 .pf-banded {
@@ -692,16 +631,16 @@ button {
 }
 
 .pf-section-title {
-  font-size: clamp(1.6rem, 3.6vw, 2.25rem);
-  font-weight: 700;
+  font-size: clamp(1.65rem, 3.6vw, 2.3rem);
+  font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.15;
+  line-height: 1.14;
   color: var(--text);
 }
 
 .pf-section-sub {
-  max-width: 40rem;
-  font-size: 0.96rem;
+  max-width: 42rem;
+  font-size: 0.98rem;
   line-height: 1.62;
   color: var(--text-secondary);
 }
@@ -717,17 +656,12 @@ button {
 .pf-spotlight-card {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
-  padding: 1.5rem;
+  gap: 1.75rem;
+  padding: 1.6rem;
   border-radius: 1.25rem;
-  background: linear-gradient(
-    140deg,
-    rgba(255, 99, 99, 0.08) 0%,
-    rgba(18, 19, 26, 0.96) 45%,
-    rgba(160, 65, 255, 0.08) 100%
-  );
-  border: 1px solid rgba(255, 99, 99, 0.28);
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, #f6f5ff 0%, #ffffff 65%, #f5f3ff 100%);
+  border: 1px solid var(--border-accent);
+  box-shadow: 0 12px 32px rgba(91, 70, 246, 0.08);
   align-items: center;
 }
 
@@ -740,38 +674,40 @@ button {
 .pf-spotlight-badge {
   display: inline-flex;
   align-self: flex-start;
-  padding: 0.3rem 0.7rem;
+  padding: 0.32rem 0.75rem;
   border-radius: 9999px;
-  background: rgba(255, 99, 99, 0.16);
-  border: 1px solid rgba(255, 99, 99, 0.36);
+  background: var(--lavender-soft);
+  border: 1px solid var(--border-accent);
   font-family: var(--font-mono), monospace;
   font-size: 0.66rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #fecaca;
+  color: var(--indigo);
 }
 
 .pf-spotlight-title {
-  font-size: clamp(1.35rem, 3vw, 1.75rem);
-  font-weight: 700;
+  font-size: clamp(1.38rem, 3vw, 1.8rem);
+  font-weight: 800;
   letter-spacing: -0.025em;
   color: var(--text);
 }
 
 .pf-spotlight-desc {
-  font-size: 0.94rem;
+  font-size: 0.95rem;
   line-height: 1.64;
   color: var(--text-secondary);
 }
 
 .pf-mini-arch {
   border-radius: 1rem;
-  padding: 1.1rem;
-  background: rgba(7, 8, 11, 0.88);
-  border: 1px solid var(--border-strong);
+  padding: 1.15rem;
+  background: var(--navy-dark);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
+  box-shadow: 0 18px 36px rgba(15, 18, 33, 0.22);
 }
 
 .pf-mini-arch-head {
@@ -781,9 +717,9 @@ button {
   font-family: var(--font-mono), monospace;
   font-size: 0.65rem;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: #94a3b8;
   padding-bottom: 0.45rem;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .pf-status-live {
@@ -792,33 +728,34 @@ button {
 }
 
 .pf-mini-step {
-  padding: 0.65rem 0.8rem;
+  padding: 0.65rem 0.85rem;
   border-radius: 0.65rem;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   display: flex;
   flex-direction: column;
   gap: 0.15rem;
   font-size: 0.82rem;
   font-weight: 600;
+  color: #ffffff;
 }
 
 .pf-mini-step.is-highlight {
-  background: rgba(160, 65, 255, 0.12);
-  border-color: rgba(160, 65, 255, 0.34);
+  background: rgba(91, 70, 246, 0.24);
+  border-color: rgba(139, 92, 246, 0.45);
 }
 
 .pf-mini-lbl {
   font-family: var(--font-mono), monospace;
   font-size: 0.6rem;
   letter-spacing: 0.09em;
-  color: var(--raycast-coral);
+  color: #a5b4fc;
 }
 
 .pf-mini-arrow {
   text-align: center;
   font-size: 0.8rem;
-  color: var(--text-muted);
+  color: #94a3b8;
 }
 
 /* ---------- Full-Width Horizontal Case-Study Rows ---------- */
@@ -833,10 +770,11 @@ button {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
-  padding: 1.4rem;
+  padding: 1.5rem;
   border-radius: 1.1rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
   transition:
     border-color 220ms var(--ease),
     transform 220ms var(--ease),
@@ -844,9 +782,9 @@ button {
 }
 
 .pf-row-card:hover {
-  border-color: rgba(255, 99, 99, 0.4);
+  border-color: var(--indigo);
   transform: translateY(-2px);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 14px 32px rgba(91, 70, 246, 0.1);
 }
 
 .pf-row-main {
@@ -867,20 +805,20 @@ button {
 }
 
 .pf-row-num {
-  color: var(--raycast-coral);
+  color: var(--indigo);
   font-weight: 700;
 }
 
 .pf-row-title {
-  font-size: 1.22rem;
+  font-size: 1.24rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
 }
 
 .pf-row-desc {
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 0.92rem;
+  line-height: 1.62;
   color: var(--text-secondary);
 }
 
@@ -900,13 +838,13 @@ button {
 }
 
 .pf-row-metric-val {
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--text);
 }
 
 .pf-row-metric-lbl {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
 }
 
@@ -915,7 +853,7 @@ button {
   font-family: var(--font-mono), monospace;
   font-size: 0.76rem;
   font-weight: 600;
-  color: var(--raycast-coral);
+  color: var(--indigo);
   margin-top: 0.25rem;
 }
 
@@ -934,24 +872,25 @@ button {
 }
 
 .pf-cap-card {
-  padding: 1.4rem;
+  padding: 1.45rem;
   border-radius: 1rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.025);
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
 }
 
 .pf-cap-card h3 {
-  font-size: 1.04rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text);
 }
 
 .pf-cap-card p {
-  font-size: 0.88rem;
-  line-height: 1.62;
+  font-size: 0.9rem;
+  line-height: 1.64;
   color: var(--text-secondary);
 }
 
@@ -964,9 +903,9 @@ button {
 }
 
 .pf-skill-block {
-  padding: 1.4rem;
+  padding: 1.5rem;
   border-radius: 1.1rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -974,7 +913,7 @@ button {
 }
 
 .pf-skill-block-title {
-  font-size: 1.05rem;
+  font-size: 1.06rem;
   font-weight: 700;
   color: var(--text);
 }
@@ -992,7 +931,7 @@ button {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-muted);
-  padding-top: 0.3rem;
+  padding-top: 0.32rem;
 }
 
 /* ---------- 04 About Split & Profile Card ---------- */
@@ -1011,15 +950,10 @@ button {
 }
 
 .pf-profile-card {
-  padding: 1.75rem 1.4rem;
+  padding: 1.85rem 1.4rem;
   border-radius: 1.15rem;
-  background: linear-gradient(
-    145deg,
-    rgba(255, 99, 99, 0.1) 0%,
-    #101218 50%,
-    rgba(160, 65, 255, 0.1) 100%
-  );
-  border: 1px solid var(--border-strong);
+  background: linear-gradient(145deg, #f5f4ff 0%, #ffffff 55%, #eef0ff 100%);
+  border: 1px solid var(--border-accent);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1031,33 +965,32 @@ button {
   width: 4.5rem;
   height: 4.5rem;
   border-radius: 1.1rem;
-  background: linear-gradient(135deg, #ff6363 0%, #c93b5b 58%, #a041ff 100%);
+  background: linear-gradient(135deg, #5b46f6 0%, #7c3aed 100%);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono), monospace;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   font-weight: 800;
   color: #ffffff;
   margin-bottom: 0.4rem;
-  box-shadow: 0 12px 32px rgba(255, 99, 99, 0.3);
+  box-shadow: 0 12px 28px rgba(91, 70, 246, 0.28);
 }
 
 .pf-profile-name {
-  font-size: 1.05rem;
+  font-size: 1.06rem;
   font-weight: 700;
   color: var(--text);
 }
 
 .pf-profile-role {
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   color: var(--text-secondary);
 }
 
 .pf-profile-org {
   font-family: var(--font-mono), monospace;
   font-size: 0.74rem;
-  color: var(--raycast-coral);
+  color: var(--indigo);
 }
 
 .pf-social-row {
@@ -1070,10 +1003,10 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.55rem 0.5rem;
-  border-radius: 0.7rem;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--border);
+  padding: 0.58rem 0.5rem;
+  border-radius: 0.65rem;
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--text-secondary);
@@ -1084,9 +1017,9 @@ button {
 }
 
 .pf-social-btn:hover {
-  color: var(--text);
-  border-color: rgba(255, 99, 99, 0.4);
-  background: rgba(255, 99, 99, 0.09);
+  color: var(--indigo);
+  border-color: var(--indigo);
+  background: var(--lavender-soft);
 }
 
 .pf-about-right {
@@ -1108,24 +1041,24 @@ button {
 }
 
 .pf-page-h1 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.032em;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
   color: var(--text);
   margin-top: 0.45rem;
 }
 
 .pf-page-lead {
   max-width: 44rem;
-  font-size: 0.98rem;
+  font-size: 1rem;
   line-height: 1.66;
   color: var(--text-secondary);
   margin-top: 0.75rem;
 }
 
 .pf-inline-link {
-  color: var(--raycast-coral);
+  color: var(--indigo);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -1141,11 +1074,11 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.45rem 0.9rem;
+  padding: 0.46rem 0.95rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.04);
+  background: #ffffff;
   border: 1px solid var(--border-strong);
-  font-size: 0.82rem;
+  font-size: 0.83rem;
   font-weight: 500;
   color: var(--text-secondary);
   transition:
@@ -1155,13 +1088,13 @@ button {
 }
 
 .pf-filter-pill:hover {
-  color: var(--text);
-  border-color: rgba(255, 99, 99, 0.45);
+  color: var(--indigo);
+  border-color: var(--indigo);
 }
 
 .pf-filter-pill.is-active {
-  background: rgba(255, 99, 99, 0.16);
-  border-color: rgba(255, 99, 99, 0.52);
+  background: var(--indigo);
+  border-color: var(--indigo);
   color: #ffffff;
 }
 
@@ -1170,8 +1103,13 @@ button {
   font-size: 0.7rem;
   padding: 0.08rem 0.42rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.09);
-  color: var(--text);
+  background: rgba(15, 23, 42, 0.08);
+  color: inherit;
+}
+
+.pf-filter-pill.is-active .pf-filter-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
 }
 
 .pf-group-block {
@@ -1181,14 +1119,14 @@ button {
 }
 
 .pf-group-head h2 {
-  font-size: 1.38rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: 1.42rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
   color: var(--text);
 }
 
 .pf-group-head p {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
   margin-top: 0.25rem;
 }
@@ -1202,7 +1140,7 @@ button {
 }
 
 .pf-cta-band-text {
-  font-size: 1.05rem;
+  font-size: 1.06rem;
   color: var(--text-secondary);
 }
 
@@ -1240,29 +1178,31 @@ button {
 }
 
 .pf-timeline-dot {
-  margin-top: 1.25rem;
+  margin-top: 1.3rem;
   width: 0.7rem;
   height: 0.7rem;
   border-radius: 9999px;
-  background: var(--bg);
-  border: 2px solid var(--raycast-coral);
+  background: #ffffff;
+  border: 2px solid var(--indigo);
   z-index: 1;
 }
 
 .pf-timeline-item.is-open .pf-timeline-dot {
-  background: var(--raycast-red);
-  box-shadow: 0 0 12px rgba(255, 99, 99, 0.65);
+  background: var(--indigo);
+  box-shadow: 0 0 0 4px rgba(91, 70, 246, 0.16);
 }
 
 .pf-timeline-card {
   border-radius: 1rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
   overflow: hidden;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.025);
 }
 
 .pf-timeline-item.is-open .pf-timeline-card {
-  border-color: rgba(255, 99, 99, 0.34);
+  border-color: var(--border-accent);
+  box-shadow: 0 10px 26px rgba(91, 70, 246, 0.08);
 }
 
 .pf-timeline-trigger {
@@ -1286,28 +1226,30 @@ button {
 
 .pf-timeline-period {
   font-family: var(--font-mono), monospace;
-  font-size: 0.72rem;
-  color: var(--raycast-coral);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--indigo);
 }
 
 .pf-timeline-badge {
   font-family: var(--font-mono), monospace;
   font-size: 0.64rem;
-  padding: 0.14rem 0.5rem;
+  font-weight: 600;
+  padding: 0.14rem 0.52rem;
   border-radius: 9999px;
-  background: rgba(34, 197, 94, 0.12);
-  border: 1px solid rgba(34, 197, 94, 0.3);
-  color: #86efac;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #047857;
 }
 
 .pf-timeline-title {
-  font-size: 1.1rem;
+  font-size: 1.12rem;
   font-weight: 700;
   color: var(--text);
 }
 
 .pf-timeline-org {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   color: var(--text-secondary);
   margin-top: 0.15rem;
 }
@@ -1316,12 +1258,13 @@ button {
   width: 1.9rem;
   height: 1.9rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--bg-band);
   border: 1px solid var(--border-strong);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-size: 1.05rem;
+  color: var(--text);
   flex-shrink: 0;
 }
 
@@ -1335,7 +1278,7 @@ button {
 
 .pf-timeline-summary {
   padding-top: 0.9rem;
-  font-size: 0.92rem;
+  font-size: 0.93rem;
   line-height: 1.65;
   color: var(--text-secondary);
 }
@@ -1346,9 +1289,9 @@ button {
   flex-direction: column;
   gap: 0.6rem;
   padding-left: 1.15rem;
-  font-size: 0.9rem;
-  line-height: 1.65;
-  color: #d4d4d8;
+  font-size: 0.92rem;
+  line-height: 1.66;
+  color: #334155;
 }
 
 .pf-timeline-links {
@@ -1365,23 +1308,23 @@ button {
 }
 
 .pf-achieve-card {
-  padding: 1.2rem 1.3rem;
+  padding: 1.25rem 1.35rem;
   border-radius: 0.95rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
   display: flex;
   align-items: flex-start;
   gap: 0.85rem;
-  font-size: 0.9rem;
-  line-height: 1.6;
-  color: #e4e4e7;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: #334155;
 }
 
 .pf-achieve-num {
   font-family: var(--font-mono), monospace;
   font-size: 0.74rem;
   font-weight: 700;
-  color: var(--raycast-coral);
+  color: var(--indigo);
   padding-top: 0.15rem;
 }
 
@@ -1389,13 +1332,8 @@ button {
 
 .pf-case-banner {
   padding: clamp(2.5rem, 6vw, 4.25rem) 0;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 99, 99, 0.18) 0%,
-    rgba(160, 65, 255, 0.16) 55%,
-    rgba(12, 13, 18, 0.95) 100%
-  );
-  border-bottom: 1px solid var(--border-strong);
+  background: linear-gradient(135deg, #4f46e5 0%, #6d28d9 55%, #312e81 100%);
+  color: #ffffff;
 }
 
 .pf-case-banner-inner {
@@ -1411,24 +1349,25 @@ button {
   gap: 0.45rem;
   font-family: var(--font-mono), monospace;
   font-size: 0.75rem;
-  color: var(--text-secondary);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .pf-breadcrumb a:hover {
-  color: var(--text);
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 .pf-case-h1 {
   font-size: clamp(1.9rem, 5vw, 3rem);
-  font-weight: 700;
+  font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.03em;
   color: #ffffff;
 }
 
 .pf-case-sub {
-  font-size: 0.94rem;
-  color: #e4e4e7;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .pf-article-wrap {
@@ -1442,19 +1381,19 @@ button {
 }
 
 .pf-article-lead {
-  font-size: 1.06rem;
+  font-size: 1.08rem;
   line-height: 1.7;
-  color: #e4e4e7;
+  color: var(--text);
 }
 
 .pf-callout-box {
   padding: 1rem 1.2rem;
   border-radius: 0 0.75rem 0.75rem 0;
-  background: rgba(255, 99, 99, 0.07);
-  border: 1px solid rgba(255, 99, 99, 0.22);
-  border-left: 3px solid var(--raycast-red);
-  font-size: 0.86rem;
-  line-height: 1.6;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-accent);
+  border-left: 3px solid var(--indigo);
+  font-size: 0.88rem;
+  line-height: 1.62;
   color: var(--text-secondary);
 }
 
@@ -1462,9 +1401,9 @@ button {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  padding: 1.2rem 0;
-  border-top: 1px solid var(--border-strong);
-  border-bottom: 1px solid var(--border-strong);
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .pf-stat-cell {
@@ -1474,14 +1413,14 @@ button {
 }
 
 .pf-stat-val {
-  font-size: clamp(0.98rem, 2.4vw, 1.25rem);
+  font-size: clamp(1rem, 2.4vw, 1.28rem);
   font-weight: 700;
-  color: var(--raycast-coral);
+  color: var(--indigo);
 }
 
 .pf-stat-lbl {
-  font-size: 0.75rem;
-  color: var(--text-secondary);
+  font-size: 0.76rem;
+  color: var(--text-muted);
 }
 
 .pf-article-section {
@@ -1491,8 +1430,8 @@ button {
 }
 
 .pf-article-section h2 {
-  font-size: 1.35rem;
-  font-weight: 700;
+  font-size: 1.38rem;
+  font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text);
 }
@@ -1524,13 +1463,13 @@ button {
 .pf-resume-sheet {
   display: flex;
   flex-direction: column;
-  gap: 2.25rem;
+  gap: 2rem;
 }
 
 .pf-resume-block {
-  padding: 1.5rem;
+  padding: 1.6rem;
   border-radius: 1.1rem;
-  background: var(--card-gradient);
+  background: #ffffff;
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -1540,9 +1479,10 @@ button {
 .pf-resume-block h2 {
   font-family: var(--font-mono), monospace;
   font-size: 0.78rem;
+  font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--raycast-coral);
+  color: var(--indigo);
   padding-bottom: 0.65rem;
   border-bottom: 1px solid var(--border);
 }
@@ -1551,7 +1491,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
 }
 
@@ -1587,45 +1527,46 @@ button {
 }
 
 .pf-resume-proj-head h3 {
-  font-size: 1.05rem;
+  font-size: 1.06rem;
   font-weight: 700;
   color: var(--text);
 }
 
 .pf-resume-proj-head h3 a:hover {
-  color: var(--raycast-coral);
+  color: var(--indigo);
 }
 
 .pf-resume-role {
   font-family: var(--font-mono), monospace;
-  font-size: 0.75rem;
-  color: var(--raycast-coral);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--indigo);
 }
 
 .pf-resume-stack {
   font-family: var(--font-mono), monospace;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
 }
 
 .pf-resume-summary {
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 0.92rem;
+  line-height: 1.62;
   color: var(--text-secondary);
 }
 
-/* ---------- Shared 3-Column Dark Footer ---------- */
+/* ---------- Shared Midnight-Navy 3-Column Footer ---------- */
 
 .pf-footer {
-  background: #050608;
-  border-top: 1px solid var(--border);
+  background: var(--navy-dark);
+  color: #e2e8f0;
   margin-top: auto;
 }
 
 .pf-footer-inner {
-  max-width: 70rem;
+  max-width: 72rem;
   margin: 0 auto;
-  padding: 3rem 1.25rem 2rem;
+  padding: 3.25rem 1.25rem 2.25rem;
   display: flex;
   flex-direction: column;
   gap: 2.25rem;
@@ -1644,15 +1585,19 @@ button {
   max-width: 24rem;
 }
 
+.pf-footer .pf-brand-name {
+  color: #ffffff;
+}
+
 .pf-footer-bio p {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   line-height: 1.62;
-  color: var(--text-secondary);
+  color: #94a3b8;
 }
 
 .pf-footer-email {
-  font-size: 0.86rem;
-  color: var(--raycast-coral);
+  font-size: 0.88rem;
+  color: #a5b4fc;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -1668,18 +1613,18 @@ button {
   font-size: 0.7rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: #64748b;
   margin-bottom: 0.25rem;
 }
 
 .pf-footer-col a {
-  font-size: 0.86rem;
-  color: var(--text-secondary);
+  font-size: 0.88rem;
+  color: #cbd5e1;
   transition: color 180ms ease;
 }
 
 .pf-footer-col a:hover {
-  color: var(--text);
+  color: #ffffff;
 }
 
 .pf-footer-bottom {
@@ -1688,10 +1633,10 @@ button {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  font-size: 0.78rem;
-  color: var(--text-muted);
+  padding-top: 1.35rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.8rem;
+  color: #64748b;
 }
 
 .pf-footer-mono {
@@ -1734,8 +1679,8 @@ button {
 
 @media (min-width: 980px) {
   .pf-hero-grid {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    gap: 3.25rem;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: 3.5rem;
   }
 
   .pf-spotlight-card {
@@ -1744,8 +1689,8 @@ button {
   }
 
   .pf-row-card {
-    grid-template-columns: minmax(0, 1fr) 14.5rem;
-    padding: 1.6rem 1.75rem;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    padding: 1.65rem 1.85rem;
     gap: 2rem;
     align-items: center;
   }
@@ -1762,19 +1707,11 @@ button {
 @media print {
   .pf-header,
   .pf-footer,
-  .pf-no-print,
-  .pf-backdrop {
+  .pf-no-print {
     display: none !important;
   }
 
-  body {
-    background: #ffffff;
-    color: #111111;
-  }
-
   .pf-resume-block {
-    background: #ffffff;
     border-color: #dddddd;
-    color: #111111;
   }
 }

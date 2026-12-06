@@ -8,9 +8,9 @@ import {
 } from "../data/portfolioData";
 
 export const metadata = {
-  title: "About — Neelam Gangadhara Gannibabu (GD)",
+  title: "About — Gangadhar Neelam",
   description:
-    "Background, Celebal Technologies leadership experience, Databricks certification, and career timeline of Neelam Gangadhara Gannibabu.",
+    "Background, Celebal Technologies leadership experience, Databricks certification, and career timeline of Gangadhar Neelam.",
 };
 
 export default function AboutPage() {
@@ -21,7 +21,7 @@ export default function AboutPage() {
         <div className="pf-container pf-stack-md">
           <div>
             <span className="pf-eyebrow">ABOUT ME</span>
-            <h1 className="pf-page-h1">Hi, I&apos;m Gangadhara (GD)</h1>
+            <h1 className="pf-page-h1">Hi, I&apos;m Gangadhar</h1>
             <p className="pf-page-lead">
               Senior Data Scientist, MLOps Architect &amp; Reporting Manager
               building applied AI systems for Manufacturing, Energy, and Supply

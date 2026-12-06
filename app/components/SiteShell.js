@@ -20,13 +20,7 @@ export default function SiteShell({ children }) {
 
   return (
     <div className="pf-shell">
-      <div className="pf-backdrop" aria-hidden="true">
-        <div className="pf-aura" />
-        <div className="pf-aura-secondary" />
-        <div className="pf-grid-mask" />
-      </div>
-
-      {/* Shared Sticky Header (Harrison Jansma Structure × Raycast Dark Grading) */}
+      {/* Shared Sticky Header */}
       <header className="pf-header">
         <div className="pf-header-inner">
           <Link href="/" className="pf-brand">

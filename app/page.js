@@ -29,7 +29,8 @@ export default function HomePage() {
             </div>
 
             <h1 className="pf-hero-title">
-              Neelam <span className="pf-serif-accent">Gangadhara</span>
+              <span>Gangadhar</span>
+              <span>Neelam</span>
             </h1>
 
             <p className="pf-hero-lead">{PROFILE.headlineLead}</p>

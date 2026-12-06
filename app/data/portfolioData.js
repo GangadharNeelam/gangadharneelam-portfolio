@@ -1,15 +1,14 @@
 /**
- * PORTFOLIO DATA — NEELAM GANGADHARA GANNIBABU (GD)
+ * PORTFOLIO DATA — GANGADHAR NEELAM
  * ---------------------------------------------------------------------------
- * Structured directly from GD's resume across 7 enterprise ML/GenAI/MLOps
- * client engagements, Celebal Technologies experience, certifications, and
- * technical stack.
+ * Structured across 7 enterprise ML, GenAI, Forecasting & MLOps engagements,
+ * Celebal Technologies experience, certifications, and technical stack.
  */
 
 export const PROFILE = {
-  monogram: "GD",
-  shortName: "Neelam Gangadhara",
-  fullName: "Neelam Gangadhara Gannibabu",
+  monogram: "G",
+  shortName: "Gangadhar Neelam",
+  fullName: "Gangadhar Neelam",
   kicker: "DATA SCIENCE · MLOPS · GENAI",
   rolePill: "SENIOR DATA SCIENTIST · MLOPS · GENAI",
   headlineLead:
