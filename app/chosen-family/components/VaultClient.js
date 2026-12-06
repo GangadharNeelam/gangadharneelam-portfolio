@@ -1,13 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import PhotoGalleryClient from "./PhotoGalleryClient";
-import {
-  EyeIcon,
-  HeartEmblem,
-  LockEmblem,
-  OrnamentDivider,
-} from "./Ornaments";
+import MemoryReelClient from "./MemoryReelClient";
+import { EyeIcon } from "./Ornaments";
 
 export default function VaultClient({ initialProfile = null }) {
   const [profile, setProfile] = useState(initialProfile);
@@ -32,7 +27,7 @@ export default function VaultClient({ initialProfile = null }) {
       const data = await res.json();
 
       if (!res.ok || !data.authenticated) {
-        setError(data.error || "Invalid name or passcode.");
+        setError(data.error || "That name and word didn't match.");
         return;
       }
 
@@ -40,7 +35,7 @@ export default function VaultClient({ initialProfile = null }) {
       setUsername("");
       setPasscode("");
     } catch {
-      setError("Could not connect. Please try again.");
+      setError("Could not connect right now. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -57,43 +52,70 @@ export default function VaultClient({ initialProfile = null }) {
     }
   };
 
+  /* ===================================================================== */
+  /* BESPOKE STATIONERY ENTRANCE (BEFORE LOGIN)                            */
+  /* ===================================================================== */
   if (!profile) {
     return (
-      <div className="cf-container">
-        <div className="cf-login-wrap">
-          <div className="cf-lock-badge">
-            <LockEmblem size={22} />
+      <div className="cf-container cf-gate-stage">
+        <div className="cf-gate-sheet">
+          <div className="cf-wax-seal" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+              <circle
+                cx="24"
+                cy="24"
+                r="21"
+                fill="#A64F35"
+                fillOpacity="0.11"
+                stroke="#A64F35"
+                strokeWidth="1.2"
+              />
+              <circle
+                cx="24"
+                cy="24"
+                r="16.5"
+                stroke="#A64F35"
+                strokeOpacity="0.45"
+                strokeWidth="0.9"
+                strokeDasharray="2 2.5"
+              />
+              <path
+                d="M24 14.5C25.9 18.2 28.4 20.6 32 22.5C28.4 24.4 25.9 26.8 24 30.5C22.1 26.8 19.6 24.4 16 22.5C19.6 20.6 22.1 18.2 24 14.5Z"
+                stroke="#A64F35"
+                strokeWidth="1.3"
+                fill="#FCFAF5"
+              />
+              <circle cx="24" cy="22.5" r="2.1" fill="#A64F35" />
+            </svg>
           </div>
 
-          <div className="cf-login-head">
-            <span className="cf-eyebrow">Private Access</span>
-            <h1 className="cf-login-title">Personal Keepsake Vault</h1>
-            <p className="cf-login-desc">
-              A private corner for our inner circle — sign in with your name and
-              passcode to open our shared memories and gratitude.
+          <div className="cf-gate-head">
+            <h1 className="cf-gate-title">A quiet page, just for us</h1>
+            <p className="cf-gate-sub">
+              Write your name and our word to open your letter and memories.
             </p>
           </div>
 
-          <form className="cf-login-form" onSubmit={handleLogin} noValidate>
-            <div className="cf-field">
-              <label htmlFor="vault-username" className="cf-field-label">
-                Name
+          <form className="cf-gate-form" onSubmit={handleLogin} noValidate>
+            <div className="cf-line-field">
+              <label htmlFor="vault-username" className="cf-line-label">
+                Your name
               </label>
               <input
                 id="vault-username"
                 name="username"
                 type="text"
                 autoComplete="username"
-                placeholder="Enter your name"
-                className="cf-input"
+                placeholder="Varma or Gayathri"
+                className="cf-line-input"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 required
               />
             </div>
 
-            <div className="cf-field">
-              <label htmlFor="vault-passcode" className="cf-field-label">
+            <div className="cf-line-field">
+              <label htmlFor="vault-passcode" className="cf-line-label">
                 Passcode
               </label>
               <div className="cf-input-wrap">
@@ -103,7 +125,7 @@ export default function VaultClient({ initialProfile = null }) {
                   type={showPasscode ? "text" : "password"}
                   autoComplete="current-password"
                   placeholder="Enter your passcode"
-                  className="cf-input cf-input--passcode"
+                  className="cf-line-input cf-line-input--pass"
                   value={passcode}
                   onChange={(e) => setPasscode(e.target.value)}
                   required
@@ -127,10 +149,10 @@ export default function VaultClient({ initialProfile = null }) {
 
             <button
               type="submit"
-              className="cf-btn cf-btn--primary"
+              className="cf-gate-submit"
               disabled={submitting}
             >
-              {submitting ? "Unlocking..." : "Open Our Memories"}
+              {submitting ? "Opening..." : "Open letter"}
             </button>
           </form>
         </div>
@@ -138,101 +160,72 @@ export default function VaultClient({ initialProfile = null }) {
     );
   }
 
+  /* ===================================================================== */
+  /* BESPOKE OPEN EDITORIAL LETTER + MOVING MEMORY REEL (AFTER LOGIN)      */
+  /* ===================================================================== */
   return (
-    <div className="cf-container">
-      {/* Member Header */}
-      <div className="cf-vault-topbar">
-        <div>
-          <span className="cf-eyebrow">{profile.roleBadge}</span>
-          <h1 className="cf-page-title" style={{ marginTop: "4px" }}>
-            {profile.greeting}
-          </h1>
-        </div>
-        <button
-          type="button"
-          className="cf-btn cf-btn--secondary"
-          onClick={handleLogout}
-          disabled={signingOut}
-        >
-          {signingOut ? "Signing out..." : "Sign Out"}
-        </button>
+    <div className="cf-vault-experience">
+      <div className="cf-container">
+        {/* Quiet Dedication Line — No Eyebrows or Boxed Badges */}
+        <header className="cf-letter-topbar">
+          <h1 className="cf-letter-dedication">{profile.dedication}</h1>
+          <button
+            type="button"
+            className="cf-quiet-signout"
+            onClick={handleLogout}
+            disabled={signingOut}
+          >
+            {signingOut ? "Closing..." : "Sign out"}
+          </button>
+        </header>
+
+        {/* Asymmetric Matted Portrait + Open Personal Letter Spread */}
+        <article className="cf-letter-spread" aria-label={`Letter ${profile.dedication}`}>
+          <figure className="cf-matted-portrait">
+            <div className="cf-matted-inner">
+              <div className="cf-matted-photo">
+                <img
+                  src={profile.featuredPhoto.src}
+                  alt={profile.featuredPhoto.alt}
+                  style={{
+                    objectPosition:
+                      profile.featuredPhoto.objectPosition || "center 20%",
+                  }}
+                />
+              </div>
+              {profile.featuredPhoto.marginNote && (
+                <figcaption className="cf-matted-note">
+                  {profile.featuredPhoto.marginNote}
+                </figcaption>
+              )}
+            </div>
+          </figure>
+
+          <div className="cf-letter-body">
+            <p className="cf-letter-salutation">{profile.salutation}</p>
+
+            <div className="cf-letter-prose">
+              {profile.letterParagraphs.map((paragraph, idx) => (
+                <p key={idx}>{paragraph}</p>
+              ))}
+            </div>
+
+            <div className="cf-letter-closing">
+              <span className="cf-letter-rule" aria-hidden="true" />
+              <p className="cf-letter-signoff-line">{profile.signOffLine}</p>
+              <p className="cf-letter-signature">{profile.signature}</p>
+            </div>
+          </div>
+        </article>
       </div>
 
-      {/* Top Keepsake Card: Our Bond & Gratitude */}
-      <section className="cf-vault-hero" aria-labelledby="bond-heading">
-        <div className="cf-vault-featured-img">
-          <img
-            src={profile.featuredPhoto.src}
-            alt={profile.featuredPhoto.alt}
-            style={{
-              objectPosition:
-                profile.featuredPhoto.objectPosition || "center 20%",
-            }}
-          />
-        </div>
-
-        <div className="cf-vault-story">
-          <div>
-            <span className="cf-eyebrow">
-              <HeartEmblem size={14} />
-              <span>Between Us</span>
-            </span>
-            <h2 id="bond-heading" className="cf-vault-bond-title">
-              {profile.bondHeading}
-            </h2>
-            <p className="cf-vault-bond-intro" style={{ marginTop: "8px" }}>
-              {profile.bondIntro}
-            </p>
-          </div>
-
-          <div className="cf-gratitude-card">
-            <span
-              className="cf-eyebrow"
-              style={{ color: "var(--cf-forest)" }}
-            >
-              A Note of Gratitude
-            </span>
-            <p className="cf-gratitude-quote">&ldquo;{profile.gratitudeQuote}&rdquo;</p>
-          </div>
-
-          <div className="cf-bond-pillars">
-            <span
-              className="cf-eyebrow"
-              style={{ color: "var(--cf-ink-secondary)" }}
-            >
-              What Defines Our Bond
-            </span>
-            {profile.bondPillars.map((pillar) => (
-              <div key={pillar.num} className="cf-bond-pillar">
-                <span className="cf-bond-num">{pillar.num}</span>
-                <div className="cf-bond-pillar-copy">
-                  <span className="cf-bond-pillar-title">{pillar.title}</span>
-                  <span className="cf-bond-pillar-text">{pillar.text}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <OrnamentDivider variant="hairline" />
-
-      {/* Shared Photo Collection — Always titled "Our Memories" */}
-      <section aria-labelledby="our-memories-heading">
-        <div className="cf-vault-memories-head">
-          <h2 id="our-memories-heading" className="cf-vault-section-title">
-            Our Memories
-          </h2>
-          <p className="cf-vault-section-sub">
-            Tap any photograph to view it full-screen and read its story.
-          </p>
-        </div>
-
-        <PhotoGalleryClient
-          photos={profile.photos}
-          galleryLabel="Our Memories photo gallery"
-        />
-      </section>
+      {/* Whisper-Slow Moving Memory Reel (Analog Filmstrip / Train) */}
+      <MemoryReelClient
+        key={profile.id}
+        photos={profile.photos}
+        title={profile.reelTitle}
+        note={profile.reelNote}
+      />
     </div>
   );
 }
