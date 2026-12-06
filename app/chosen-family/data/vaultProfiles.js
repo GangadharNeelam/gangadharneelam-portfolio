@@ -70,13 +70,117 @@ const PRIVATE_PHOTO_NOTES = {
       objectPosition: "center 18%",
       order: 1,
     },
+    "gayathri-roses.jpg": {
+      caption: "Peach & pink roses",
+      description:
+        "That soft, shy smile looking down at a little bouquet — one of those gentle moments you want to freeze forever.",
+      orientation: "portrait",
+      objectPosition: "center 22%",
+      order: 2,
+    },
+    "gayathri-tiny-flower.jpg": {
+      caption: "A tiny flower on an evening walk",
+      description:
+        "Stopping mid-walk just to hold out a little white wildflower — turning an ordinary night street into something sweet.",
+      orientation: "portrait",
+      objectPosition: "center 26%",
+      order: 3,
+    },
+    "gayathri-green-bangles.jpg": {
+      caption: "Green bangles & biggest smile",
+      description:
+        "Hands up showing off the sparkling green bangles and jhumkas — pure joy in a single frame.",
+      orientation: "portrait",
+      objectPosition: "center 24%",
+      order: 4,
+    },
+    "gayathri-gorintaku.jpg": {
+      caption: "Fresh gorintaku palms",
+      description:
+        "Peeking out behind bright orange gorintaku fingertips — classic tradition mixed with effortless playfulness.",
+      orientation: "portrait",
+      objectPosition: "center 26%",
+      order: 5,
+    },
+    "gayathri-terrace-night.jpg": {
+      caption: "City lights from the terrace",
+      description:
+        "Quiet breeze on the rooftop with the whole city glowing behind — calm, easy, and unhurried.",
+      orientation: "portrait",
+      objectPosition: "center 22%",
+      order: 6,
+    },
+    "gayathri-evening-path.jpg": {
+      caption: "Evening stroll under the lights",
+      description:
+        "Walking down the quiet evening lane with warm streetlights and soft clouds overhead.",
+      orientation: "portrait",
+      objectPosition: "center 26%",
+      order: 7,
+    },
+    "gayathri-midnight-platform.jpg": {
+      caption: "23:50 on the platform",
+      description:
+        "Late-night train station lights, a cozy hoodie, and that tired-but-happy smile right before midnight.",
+      orientation: "portrait",
+      objectPosition: "center 24%",
+      order: 8,
+    },
+    "gayathri-pani-puri.jpg": {
+      caption: "Red umbrella pani puri stop",
+      description:
+        "No evening feels complete without a street-side pani puri break under the bright red umbrella.",
+      orientation: "portrait",
+      objectPosition: "center 22%",
+      order: 9,
+    },
+    "gayathri-street-snacks.jpg": {
+      caption: "Evening snacks & hot jalebi",
+      description:
+        "Warm yellow stall lights, fresh samosas and jalebis, and the happiest street-food pitstop.",
+      orientation: "portrait",
+      objectPosition: "center 22%",
+      order: 10,
+    },
+    "gayathri-shades.jpg": {
+      caption: "Aviators & full attitude",
+      description:
+        "Sunglasses indoors, playful pout, and zero seriousness — always knowing how to make the room laugh.",
+      orientation: "portrait",
+      objectPosition: "center 20%",
+      order: 11,
+    },
+    "gayathri-fairy-lights.jpg": {
+      caption: "Under the fairy lights",
+      description:
+        "Cozy corner glow, the world map behind, and a quiet, comfortable evening indoors.",
+      orientation: "portrait",
+      objectPosition: "center 28%",
+      order: 12,
+    },
+    "gayathri-kitchen-floor.jpg": {
+      caption: "Kitchen floor cooking",
+      description:
+        "Sitting right on the floor making food together — the most real, homey kind of happiness.",
+      orientation: "portrait",
+      objectPosition: "center 26%",
+      order: 13,
+    },
+    "gayathri-scrunch-smile.jpg": {
+      caption: "Unfiltered scrunched-nose laugh",
+      description:
+        "Pure, unguarded laughter caught right up close — the kind of comfort you only have with chosen family.",
+      orientation: "portrait",
+      objectPosition: "center 32%",
+      order: 14,
+    },
     "gayathri-candid.jpg": {
       caption: "Mid-call afternoon",
       description:
         "Nothing posed, nothing planned — just a real, ordinary afternoon caught in the middle of a call, which somehow makes it one of my favourites.",
       orientation: "landscape",
       objectPosition: "center 24%",
-      order: 2,
+      order: 15,
     },
   },
 };
