@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import MemoryReelClient from "./MemoryReelClient";
+import PhotoGalleryClient from "./PhotoGalleryClient";
 import { EyeIcon } from "./Ornaments";
 
 export default function VaultClient({ initialProfile = null }) {
@@ -166,9 +167,8 @@ export default function VaultClient({ initialProfile = null }) {
   return (
     <div className="cf-vault-experience">
       <div className="cf-container">
-        {/* Quiet Dedication Line - No Eyebrows or Boxed Badges */}
-        <header className="cf-letter-topbar">
-          <h1 className="cf-letter-dedication">{profile.dedication}</h1>
+        {/* Minimal Quiet Sign-Out Bar (No Dedication Heading) */}
+        <div className="cf-letter-topbar cf-letter-topbar--minimal">
           <button
             type="button"
             className="cf-quiet-signout"
@@ -177,10 +177,10 @@ export default function VaultClient({ initialProfile = null }) {
           >
             {signingOut ? "Closing..." : "Sign out"}
           </button>
-        </header>
+        </div>
 
         {/* Asymmetric Matted Portrait + Open Personal Letter Spread */}
-        <article className="cf-letter-spread" aria-label={`Letter ${profile.dedication}`}>
+        <article className="cf-letter-spread" aria-label={`Letter for ${profile.displayName}`}>
           <figure className="cf-matted-portrait">
             <div className="cf-matted-inner">
               <div className="cf-matted-photo">
@@ -217,6 +217,30 @@ export default function VaultClient({ initialProfile = null }) {
             </div>
           </div>
         </article>
+
+        {/* Dedicated "Our Memories Together" Gallery */}
+        {profile.togetherPhotos && profile.togetherPhotos.length > 0 && (
+          <section
+            className="cf-together-section"
+            aria-labelledby="cf-together-heading"
+          >
+            <div className="cf-together-head">
+              <h2 id="cf-together-heading" className="cf-reel-title">
+                {profile.togetherTitle || "Our Memories Together"}
+              </h2>
+              <p className="cf-reel-note">
+                {profile.togetherNote || "Tap any photograph to view it up close."}
+              </p>
+            </div>
+
+            <PhotoGalleryClient
+              key={`together-${profile.id}`}
+              photos={profile.togetherPhotos}
+              galleryLabel="Our Memories Together photo gallery"
+              columns={2}
+            />
+          </section>
+        )}
       </div>
 
       {/* Whisper-Slow Moving Memory Reel (Analog Filmstrip / Train) */}

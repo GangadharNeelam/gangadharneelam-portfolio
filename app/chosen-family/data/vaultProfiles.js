@@ -74,8 +74,10 @@ const PRIVATE_PHOTO_NOTES = {
       caption: "Peach & pink roses",
       description:
         "That soft, shy smile looking down at a little bouquet - one of those gentle moments you want to freeze forever.",
+      category: "Together",
       orientation: "portrait",
       objectPosition: "center 22%",
+      section: "together",
       order: 2,
     },
     "gayathri-tiny-flower.jpg": {
@@ -178,9 +180,91 @@ const PRIVATE_PHOTO_NOTES = {
       caption: "Mid-call afternoon",
       description:
         "Nothing posed, nothing planned - just a real, ordinary afternoon caught in the middle of a call, which somehow makes it one of my favourites.",
+      category: "Everyday",
       orientation: "landscape",
       objectPosition: "center 24%",
+      section: "together",
       order: 15,
+    },
+    "together-garden-evening.jpg": {
+      caption: "Evening smiles by the garden",
+      description:
+        "Easy evening air, warm smiles side by side, and zero rush to be anywhere else.",
+      category: "Evening",
+      orientation: "landscape",
+      objectPosition: "center 22%",
+      section: "together",
+      order: 16,
+    },
+    "together-cinema-credits.jpg": {
+      caption: "After the credits rolled",
+      description:
+        "Still grinning in the theatre aisle as the end credits scrolled across the screen behind us.",
+      category: "Movie Night",
+      orientation: "landscape",
+      objectPosition: "center 25%",
+      section: "together",
+      order: 17,
+    },
+    "together-rooftop-shoulders.jpg": {
+      caption: "Rooftop shoulder ride at dusk",
+      description:
+        "Pure carefree chaos on the terrace with city lights waking up all around us.",
+      category: "Terrace",
+      orientation: "portrait",
+      objectPosition: "center 32%",
+      section: "together",
+      order: 18,
+    },
+    "together-blue-bangles-gr.jpg": {
+      caption: "Blue bangles & GR in henna",
+      description:
+        "Sparkling blue silk bangles paired with a little henna heart drawn right on the palm.",
+      category: "Little Details",
+      orientation: "portrait",
+      objectPosition: "center 45%",
+      section: "together",
+      order: 19,
+    },
+    "together-green-bangles-gr.jpg": {
+      caption: "Green bangles & henna heart",
+      description:
+        "Hands held close with bright green bangles and that tiny GR heart still fresh.",
+      category: "Little Details",
+      orientation: "portrait",
+      objectPosition: "center 45%",
+      section: "together",
+      order: 20,
+    },
+    "together-daisy-focus.jpg": {
+      caption: "One small white daisy",
+      description:
+        "Holding up a tiny wildflower in focus on a quiet evening walk together.",
+      category: "Evening Walk",
+      orientation: "portrait",
+      objectPosition: "center 40%",
+      section: "together",
+      order: 21,
+    },
+    "together-flowers-lane.jpg": {
+      caption: "Yellow & magenta blooms",
+      description:
+        "Evening walk along the lane framed right behind a bright handful of yellow and magenta flowers.",
+      category: "Evening Walk",
+      orientation: "portrait",
+      objectPosition: "center 32%",
+      section: "together",
+      order: 22,
+    },
+    "together-train-doorway.jpg": {
+      caption: "At the red train doorway",
+      description:
+        "Backpack on at the bright red train door - ready for another journey together.",
+      category: "On The Move",
+      orientation: "portrait",
+      objectPosition: "center 26%",
+      section: "together",
+      order: 23,
     },
   },
 };
@@ -245,13 +329,16 @@ const VAULT_BASE_PROFILES = {
     featuredMarginNote: "Festive light & the warmth you bring everywhere.",
     salutation: "Gayathri,",
     letterParagraphs: [
-      "I wanted to write this properly, in one place that belongs just to us, because ordinary days move too fast and I never want you to wonder how deeply I notice everything you do. The way you take care of me - remembering the small things I forget about myself, making sure I have eaten, listening patiently even on the busiest days, and checking in with so much genuine warmth - stays with me far more than I know how to express in the moment.",
-      "There is a rare kind of love in how naturally you show up. You never make care feel conditional or heavy; you just bring light into a room and make everyone around you feel seen, valued, and completely at home. Even an ordinary afternoon or a half-distracted phone call feels lighter simply because you are on the other end of it.",
-      "You matter to me more than words on a screen can neatly hold. Having someone in my life who knows the real version of me - the tired days, the excited plans, the quiet moods - and still treats me with such kindness and patience is something I am endlessly thankful for. You make me feel genuinely cherished, not just on big occasions, but in the everyday rhythm of life.",
-      "When I think about the future, my biggest wish is simple: that you are always right there in my life, through every new chapter we step into. Through more festivals, new places we have yet to see, quiet evenings, and all the milestones still waiting ahead of us - I hope we keep looking out for each other and holding onto this exact warmth forever.",
+      "Thank you for coming into my life. I don't think I say it nearly enough, or properly when I do, but you have genuinely made my life so much better and brighter than it was before you. Right from day one, you never made me feel like I had to try hard or prove myself to belong. You welcomed me as I was, took the patience to actually understand me, valued me, and always made me feel wanted. That kind of comfort is rare.",
+      "It's honestly the small things with you that stay with me the most. The way you look out for me without making a big deal out of it, how you notice when my mood is off before I even say a word, the random mid-call laughs, the evening walks, street-side pani puri, or just sitting on the floor talking about nothing. You bring a kind of warmth that makes even a tiring, ordinary day feel lighter just because you're in it.",
+      "We haven't always had it easy. We've had our misunderstandings, our disagreements, and moments where things got messy or frustrating. What makes our bond so special to me isn't that we never fought, it's that even when things got hard, we didn't walk away. We stayed, figured it out, and chose each other instead of giving up. And from the bottom of my heart, I'm truly sorry for every time I hurt you, upset you, or didn't handle something the way I should have, whether I meant to or didn't even realize it at the time. You never deserved a single moment of hurt from my side.",
+      "Through everything, there is one thing that has never changed: I have only ever wished good for you, and I have always just wanted to see you genuinely happy. I pray that God hears every single prayer you've ever made, even the quiet ones you don't tell anyone about, and gives you the exact life you've always dreamed of and manifested for yourself.",
+      "More than anything, I really hope and wish that our bond stays forever. Life will keep moving, seasons will change, and we'll have new milestones and busy days ahead, but I want you in my life through all of it. Years from now, I still want us checking in on each other, laughing at the same silly things, and having each other's back the exact same way we do today.",
     ],
-    signOffLine: "Always yours in gratitude,",
+    signOffLine: "Always here for you,",
     signature: "Gangadhar",
+    togetherTitle: "Our Memories Together",
+    togetherNote: "Tap any photograph to view it up close.",
     reelTitle: "Moments I keep close",
     reelNote: "Hover or tap any frame to pause and read it up close.",
   },
@@ -297,10 +384,12 @@ function discoverPrivatePhotos(userId) {
       fileName,
       src: `/api/chosen-family/media/${encodeURIComponent(fileName)}`,
       alt: meta.caption || prettifyFilename(fileName),
+      category: meta.category || "Memory",
       caption: meta.caption || prettifyFilename(fileName),
       description: meta.description || "",
       orientation: meta.orientation || "portrait",
       objectPosition: meta.objectPosition || "center 22%",
+      section: meta.section || "reel",
     };
   });
 }
@@ -315,7 +404,9 @@ function hydrateProfile(userId) {
     privatePhotos[0] ||
     SHARED_REEL_PHOTOS[0];
 
-  const reelPhotos = [...privatePhotos, ...SHARED_REEL_PHOTOS];
+  const togetherPhotos = privatePhotos.filter((p) => p.section === "together");
+  const soloReelPhotos = privatePhotos.filter((p) => p.section !== "together");
+  const reelPhotos = [...soloReelPhotos, ...SHARED_REEL_PHOTOS];
 
   return {
     id: base.id,
@@ -331,6 +422,9 @@ function hydrateProfile(userId) {
     letterParagraphs: base.letterParagraphs,
     signOffLine: base.signOffLine,
     signature: base.signature,
+    togetherTitle: base.togetherTitle || "Our Memories Together",
+    togetherNote: base.togetherNote || "Tap any photograph to view it up close.",
+    togetherPhotos,
     reelTitle: base.reelTitle,
     reelNote: base.reelNote,
     photos: reelPhotos,

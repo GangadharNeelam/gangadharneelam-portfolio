@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { BRAND_NAME, FOOTER_CONTENT } from "../data/siteContent";
 import { CompassEmblem, OrnamentDivider } from "./Ornaments";
 
@@ -16,6 +19,11 @@ export function ChosenFamilyNav() {
 }
 
 export function ChosenFamilyFooter() {
+  const pathname = usePathname();
+  if (pathname && pathname.startsWith("/chosen-family/vault")) {
+    return null;
+  }
+
   return (
     <footer className="cf-footer" aria-label="Closing">
       <div className="cf-footer-inner">
