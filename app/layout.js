@@ -22,9 +22,15 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "GD — Neelam Gangadhara Gannibabu | gangadharneelam.com",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://gangadharneelam.com"
+  ),
+  title: {
+    default: "Neelam Gangadhara Gannibabu (GD) — Senior Data Scientist & ML Engineer",
+    template: "%s",
+  },
   description:
-    "Personal space of GD (Neelam Gangadhara Gannibabu). Built with a Raycast-inspired dark workspace theme. Portfolio coming soon.",
+    "Portfolio of Neelam Gangadhara Gannibabu (GD) — Senior Data Scientist specializing in Time-Series Forecasting, Applied ML, GenAI Reasoning, and Scalable Databricks/Azure MLOps.",
 };
 
 export default function RootLayout({ children }) {
