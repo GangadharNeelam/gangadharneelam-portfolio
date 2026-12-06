@@ -29,21 +29,21 @@ export const metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://gangadharneelam.com"
   ),
   title: {
-    default: "Chosen Family — Our Beautiful Memories",
-    template: "%s — Chosen Family",
+    default: "Chosen Family - Our Beautiful Memories",
+    template: "%s - Chosen Family",
   },
   description:
-    "Some people make ordinary moments unforgettable — a digital keepsake celebrating chosen family and cherished memories.",
+    "Some people make ordinary moments unforgettable - a digital keepsake celebrating chosen family and cherished memories.",
   openGraph: {
-    title: "Chosen Family — Our Beautiful Memories",
+    title: "Chosen Family - Our Beautiful Memories",
     description:
-      "Some people make ordinary moments unforgettable — the friends who quietly become family.",
+      "Some people make ordinary moments unforgettable - the friends who quietly become family.",
     images: [
       {
         url: "/chosen-family/trio-together.jpg",
         width: 1200,
         height: 900,
-        alt: "Chosen Family — Our Beautiful Memories",
+        alt: "Chosen Family - Our Beautiful Memories",
       },
     ],
     type: "website",

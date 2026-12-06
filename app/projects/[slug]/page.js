@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   const project = getProjectBySlug(slug);
   if (!project) return { title: "Project Not Found" };
   return {
-    title: `${project.title} — Gangadhar Neelam`,
+    title: `${project.title} - Gangadhar Neelam`,
     description: project.shortSummary,
   };
 }

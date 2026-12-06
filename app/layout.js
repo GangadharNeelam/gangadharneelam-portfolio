@@ -18,11 +18,11 @@ export const metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://gangadharneelam.com"
   ),
   title: {
-    default: "Gangadhar Neelam — Senior Data Scientist & ML Engineer",
+    default: "Gangadhar Neelam - Senior Data Scientist & ML Engineer",
     template: "%s",
   },
   description:
-    "Portfolio of Gangadhar Neelam — Senior Data Scientist specializing in Time-Series Forecasting, Applied ML, GenAI Reasoning, and Scalable Databricks & Azure MLOps.",
+    "Portfolio of Gangadhar Neelam - Senior Data Scientist specializing in Time-Series Forecasting, Applied ML, GenAI Reasoning, and Scalable Databricks & Azure MLOps.",
 };
 
 export default function RootLayout({ children }) {

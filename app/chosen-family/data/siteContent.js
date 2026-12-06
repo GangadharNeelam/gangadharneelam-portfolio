@@ -1,5 +1,5 @@
 /**
- * CHOSEN FAMILY — COMMON MEMORIES CONTENT (HOME PAGE)
+ * CHOSEN FAMILY - COMMON MEMORIES CONTENT (HOME PAGE)
  * ---------------------------------------------------------------------------
  * Home (/chosen-family) exclusively preserves shared memories among all three.
  * Private individual vaults remain accessible via direct link only (/private-vault).
@@ -10,7 +10,7 @@ export const BRAND_NAME = "Chosen Family";
 export const COMMON_MEMORIES_CONTENT = {
   title: "Our Beautiful Memories",
   subtitle:
-    "Some people make ordinary moments unforgettable — tap any frame to read the story behind it.",
+    "Some people make ordinary moments unforgettable - tap any frame to read the story behind it.",
   photos: [
     {
       id: "trio-flowers-evening",
@@ -32,7 +32,7 @@ export const COMMON_MEMORIES_CONTENT = {
       category: "Sacred Steps",
       caption: "Seated on kolam-painted temple steps together",
       description:
-        "Pausing side by side on traditional painted temple steps — peaceful energy, warm smiles, and a quiet moment of gratitude we will always hold close.",
+        "Pausing side by side on traditional painted temple steps - peaceful energy, warm smiles, and a quiet moment of gratitude we will always hold close.",
       orientation: "landscape",
       objectPosition: "center 26%",
       frameStyle: "archival",
@@ -44,7 +44,7 @@ export const COMMON_MEMORIES_CONTENT = {
       category: "Under the Night Sky",
       caption: "Close together beneath an evening sky",
       description:
-        "Heads tilted in, twilight overhead, and effortless warmth — one of those quiet candid frames that feels like home every time you look back at it.",
+        "Heads tilted in, twilight overhead, and effortless warmth - one of those quiet candid frames that feels like home every time you look back at it.",
       orientation: "landscape",
       objectPosition: "center 24%",
       frameStyle: "archival",
@@ -56,7 +56,7 @@ export const COMMON_MEMORIES_CONTENT = {
       category: "Together",
       caption: "The smiles that make every chapter worth keeping",
       description:
-        "Side by side with genuine smiles — a simple, heartfelt snapshot that captures everything that makes the three of us chosen family.",
+        "Side by side with genuine smiles - a simple, heartfelt snapshot that captures everything that makes the three of us chosen family.",
       orientation: "landscape",
       objectPosition: "center 28%",
       frameStyle: "polaroid",

@@ -8,7 +8,7 @@ import {
 } from "../data/portfolioData";
 
 export const metadata = {
-  title: "About — Gangadhar Neelam",
+  title: "About - Gangadhar Neelam",
   description:
     "Background, Celebal Technologies leadership experience, Databricks certification, and career timeline of Gangadhar Neelam.",
 };
@@ -53,7 +53,7 @@ export default function AboutPage() {
             <div className="pf-about-right">
               <p className="pf-body-p">
                 My path into machine learning started with a B.Tech in
-                Mechanical Engineering — which gave me a practical instinct for
+                Mechanical Engineering - which gave me a practical instinct for
                 physical processes, industrial telemetry, and why models only
                 matter when plant operators and supply-chain planners can
                 actually trust them.

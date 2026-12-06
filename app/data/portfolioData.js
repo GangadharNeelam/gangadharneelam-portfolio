@@ -1,5 +1,5 @@
 /**
- * PORTFOLIO DATA — GANGADHAR NEELAM
+ * PORTFOLIO DATA - GANGADHAR NEELAM
  * ---------------------------------------------------------------------------
  * Structured across 7 enterprise ML, GenAI, Forecasting & MLOps engagements,
  * Celebal Technologies experience, certifications, and technical stack.
@@ -12,7 +12,7 @@ export const PROFILE = {
   kicker: "DATA SCIENCE · MLOPS · GENAI",
   rolePill: "SENIOR DATA SCIENTIST · MLOPS · GENAI",
   headlineLead:
-    "I build production machine learning systems across Manufacturing, Energy, and Supply Chain — time-series forecasting, classical ML, GenAI reasoning, and scalable PySpark MLOps.",
+    "I build production machine learning systems across Manufacturing, Energy, and Supply Chain - time-series forecasting, classical ML, GenAI reasoning, and scalable PySpark MLOps.",
   email: "gangadharneelam07@gmail.com",
   phone: "+91 9398656511",
   linkedin: "https://www.linkedin.com/in/gangadhara-neelam",
@@ -107,13 +107,13 @@ export const PROJECTS = [
       "Exposed daily HTTP-triggered inference for incoming sales orders using Azure Function App.",
     ],
     impact:
-      "Delivered as a validated MVP cutting error substantially below the 100%+ baseline on holdout orders — advancing into client evaluation for full production rollout across ~40 warehouses.",
+      "Delivered as a validated MVP cutting error substantially below the 100%+ baseline on holdout orders - advancing into client evaluation for full production rollout across ~40 warehouses.",
     note: "Delivered as a validated enterprise MVP for Petronus Lubricants.",
   },
   {
     slug: "blaine-process-optimization",
     num: "03",
-    title: "Process Optimization — Blaine Prediction",
+    title: "Process Optimization - Blaine Prediction",
     client: "Ultratech",
     status: "Production",
     role: "Data Scientist",
@@ -302,7 +302,7 @@ export const PROJECTS = [
     problem:
       "Capital Power's legacy on-premise machine learning workloads faced scaling limits, inconsistent experiment tracking, and brittle manual deployments across environments.",
     whatIBuilt: [
-      "Designed the target end-to-end cloud MLOps architecture — covering environment topology, Git branching strategy, and strict Dev/Staging/Prod workspace isolation.",
+      "Designed the target end-to-end cloud MLOps architecture - covering environment topology, Git branching strategy, and strict Dev/Staging/Prod workspace isolation.",
       "Implemented repeatable multi-environment CI/CD workflows using Databricks Asset Bundles (DABs) and MLOps Stacks.",
       "Standardized model training, versioning, promotion, and production monitoring across the full ML lifecycle via MLflow.",
       "Served as a primary technical point of contact leading client architecture reviews and aligning platform standards with stakeholder feedback.",
@@ -322,7 +322,7 @@ export const CAPABILITIES = [
   {
     title: "Scalable MLOps & CI/CD",
     description:
-      "End-to-end Databricks Asset Bundles, Unity Catalog, Feature Tables, MLOps Stacks, and MLflow governance — moving models cleanly from Dev to Production without manual steps.",
+      "End-to-end Databricks Asset Bundles, Unity Catalog, Feature Tables, MLOps Stacks, and MLflow governance - moving models cleanly from Dev to Production without manual steps.",
   },
   {
     title: "GenAI & LLM Reasoning",
@@ -337,7 +337,7 @@ export const CAPABILITIES = [
   {
     title: "Classical ML & Retention",
     description:
-      "Customer churn scoring and SKU quadrant segmentation with LightGBM and Optuna — evaluated on commercial Precision@K, Recall@K, and Lift@K metrics that drive action.",
+      "Customer churn scoring and SKU quadrant segmentation with LightGBM and Optuna - evaluated on commercial Precision@K, Recall@K, and Lift@K metrics that drive action.",
   },
   {
     title: "Leadership & Pre-Sales",
@@ -422,7 +422,7 @@ export const EXPERIENCE_TIMELINE = [
       "Leading production ML, forecasting, GenAI, and cloud MLOps engagements across Fortune-scale clients in Manufacturing, Energy, and Supply Chain.",
     bullets: [
       "Architected and delivered scalable production ML solutions across Syngenta, Ultratech, Petronus Lubricants, Enmax Energy, and Capital Power.",
-      "Promoted to Reporting Manager — successfully trained and managed a team of 4 engineers contributing across multiple billable client engagements.",
+      "Promoted to Reporting Manager - successfully trained and managed a team of 4 engineers contributing across multiple billable client engagements.",
       "Participated in and won a client-hosted hackathon, converting the winning prototype directly into a scalable production project.",
       "Designed reusable in-house ML accelerators and actively partnered on technical pre-sales proposals that won multiple new enterprise projects.",
     ],
@@ -461,10 +461,10 @@ export const EXPERIENCE_TIMELINE = [
     summary:
       "Strong quantitative, systems-modelling, and industrial engineering foundation that directly informs my work in industrial IoT telemetry, manufacturing process optimization, and supply-chain forecasting.",
     bullets: [
-      "Built analytical problem-solving habits around physical processes — later translating directly into cement-plant Blaine optimization and real-time sensor alerting.",
+      "Built analytical problem-solving habits around physical processes - later translating directly into cement-plant Blaine optimization and real-time sensor alerting.",
     ],
     links: [
-      { label: "Process Optimization — Blaine", slug: "blaine-process-optimization" },
+      { label: "Process Optimization - Blaine", slug: "blaine-process-optimization" },
     ],
   },
 ];
@@ -472,7 +472,7 @@ export const EXPERIENCE_TIMELINE = [
 export const ACHIEVEMENTS = [
   "Databricks Certified Machine Learning Professional",
   "Won a client-hosted hackathon that directly converted into a scalable production ML engagement",
-  "Promoted to Reporting Manager — trained and mentored a team of 4 contributing across multiple billable projects",
+  "Promoted to Reporting Manager - trained and mentored a team of 4 contributing across multiple billable projects",
   "Received multiple client appreciations for high-quality production delivery across Manufacturing, Energy & Supply Chain",
 ];
 

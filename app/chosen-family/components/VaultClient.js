@@ -166,7 +166,7 @@ export default function VaultClient({ initialProfile = null }) {
   return (
     <div className="cf-vault-experience">
       <div className="cf-container">
-        {/* Quiet Dedication Line — No Eyebrows or Boxed Badges */}
+        {/* Quiet Dedication Line - No Eyebrows or Boxed Badges */}
         <header className="cf-letter-topbar">
           <h1 className="cf-letter-dedication">{profile.dedication}</h1>
           <button

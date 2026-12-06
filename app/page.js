@@ -14,7 +14,7 @@ export default function HomePage() {
   return (
     <SiteShell>
       {/* ================================================================= */}
-      {/* HERO — 2-Column Split + Production MLOps/GenAI Architecture Card  */}
+      {/* HERO - 2-Column Split + Production MLOps/GenAI Architecture Card  */}
       {/* ================================================================= */}
       <section className="pf-hero pf-grid-bg">
         <div className="pf-container pf-hero-grid">
@@ -116,7 +116,7 @@ export default function HomePage() {
               </div>
 
               <p className="pf-arch-caption">
-                The shape of the production systems below — unified pipelines,
+                The shape of the production systems below - unified pipelines,
                 segmented models, automated multi-workspace delivery.
               </p>
             </div>
@@ -125,12 +125,12 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================= */}
-      {/* 01 — SELECTED WORK (Spotlight + 3 Featured Horizontal Rows)       */}
+      {/* 01 - SELECTED WORK (Spotlight + 3 Featured Horizontal Rows)       */}
       {/* ================================================================= */}
       <section id="work" className="pf-section">
         <div className="pf-container pf-stack-md">
           <div className="pf-section-head">
-            <span className="pf-eyebrow">01 — SELECTED WORK</span>
+            <span className="pf-eyebrow">01 - SELECTED WORK</span>
             <h2 className="pf-section-title">Systems in production</h2>
             <p className="pf-section-sub">
               End-to-end machine learning, GenAI explainability, and industrial
@@ -246,12 +246,12 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================= */}
-      {/* 02 — WHAT I WORK ON (2-Column × 3-Row Capability Grid)            */}
+      {/* 02 - WHAT I WORK ON (2-Column × 3-Row Capability Grid)            */}
       {/* ================================================================= */}
       <section className="pf-section pf-banded">
         <div className="pf-container pf-stack-md">
           <div className="pf-section-head">
-            <span className="pf-eyebrow">02 — WHAT I WORK ON</span>
+            <span className="pf-eyebrow">02 - WHAT I WORK ON</span>
             <h2 className="pf-section-title">
               From raw pipelines to production scale
             </h2>
@@ -270,12 +270,12 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================= */}
-      {/* 03 — SKILLS & TOOLING (3 Stacked Categories: Case Studies + Tools)*/}
+      {/* 03 - SKILLS & TOOLING (3 Stacked Categories: Case Studies + Tools)*/}
       {/* ================================================================= */}
       <section className="pf-section">
         <div className="pf-container pf-stack-md">
           <div className="pf-section-head">
-            <span className="pf-eyebrow">03 — SKILLS &amp; TOOLING</span>
+            <span className="pf-eyebrow">03 - SKILLS &amp; TOOLING</span>
             <h2 className="pf-section-title">The stack I reach for</h2>
             <p className="pf-section-sub">
               Paired directly with the production systems where each tool was
@@ -321,7 +321,7 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================= */}
-      {/* 04 — ABOUT ME (2-Column Split: Profile Card + Narrative)          */}
+      {/* 04 - ABOUT ME (2-Column Split: Profile Card + Narrative)          */}
       {/* ================================================================= */}
       <section className="pf-section pf-banded">
         <div className="pf-container pf-about-split">
@@ -362,14 +362,14 @@ export default function HomePage() {
           </div>
 
           <div className="pf-about-right">
-            <span className="pf-eyebrow">04 — ABOUT ME</span>
+            <span className="pf-eyebrow">04 - ABOUT ME</span>
             <h2 className="pf-section-title">
               Applied ML built to survive real-world production
             </h2>
             <p className="pf-body-p">
               Over the past 4 years at Celebal Technologies, I have focused on
               turning messy operational data across Manufacturing, Energy, and
-              Supply Chain into reliable production machine learning platforms —
+              Supply Chain into reliable production machine learning platforms -
               from North American seed forecasting to 30+ cement plants running
               real-time quality recommendations.
             </p>

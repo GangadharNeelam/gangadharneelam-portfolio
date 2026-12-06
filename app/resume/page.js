@@ -9,9 +9,9 @@ import {
 } from "../data/portfolioData";
 
 export const metadata = {
-  title: "Résumé — Gangadhar Neelam",
+  title: "Résumé - Gangadhar Neelam",
   description:
-    "Full structured résumé of Gangadhar Neelam — Senior Data Scientist specializing in Forecasting, Applied ML, GenAI, and Databricks/Azure MLOps.",
+    "Full structured résumé of Gangadhar Neelam - Senior Data Scientist specializing in Forecasting, Applied ML, GenAI, and Databricks/Azure MLOps.",
 };
 
 const TECHNICAL_SKILLS = [
